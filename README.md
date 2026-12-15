@@ -24,11 +24,7 @@ HTML5, CSS3 e JavaScript
 
 ## Como ver o projeto
 
-Clone o repositório e abra o `index.html` no navegador, ou use a extensão Live Server do VS Code.
-
-```bash
-git clone https://github.com/FrancieleSZ/CosmosLibrary.git
-```
+[Teste o Projeto](link:https://francielesz.github.io/CosmosLibrary/)
 
 ## Autora
 
