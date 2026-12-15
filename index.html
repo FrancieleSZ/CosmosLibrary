@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CosmosLibrary</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="header">
+        <nav class="nav">
+            <img src="img/logo.png" alt="Logo">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="pesquisar.html">Pesquisar</a></li>
+                <li><a href="autores.html">Autores</a></li>
+                <li id="entrar"><a href="login.html">Entrar</a></li>
+                <li id="cadastrar"><a href="cadastro.html">Cadastrar</a></li>
+            </ul>
+        </nav>
+        <hr>
+    </div>
+
+    <section>
+        <div class="inicio">
+            <h2>EXPLORE UNIVERSOS SEM SAIR DO LUGAR!</h2>
+            <p>Projeto feito com carinho por uma desenvolvedora em aprendizado</p>
+            <hr>
+        </div>
+    </section>
+
+    <section class="ranking">
+        <h2>LIVROS MAIS LIDOS!</h2>
+        <p>Os favoritos dos leitores da Cosmos Library</p>
+        <canvas id="universo"></canvas>
+
+        <div class="rank">
+            <article class="livro segundo">
+                <span class="medalha"></span>
+                <img src="img/livro2.jpg" alt="Capa do segundo livro">
+                <h3>Livro 2</h3>
+                <p>Antoine De Saint-Exupêry</p>
+                <div class="base">2°</div>
+            </article>
+
+            <article class="livro primeiro">
+                <span class="medalha"></span>
+                <img src="img/livro1.jpg" alt="Capa do primeiro livro">
+                <h3>Livro 1</h3>
+                <p>Jane Austen</p>
+                <div class="base">1°</div>
+            </article>
+
+            <article class="livro terceiro">
+                <span class="medalha"></span>
+                <img src="img/livro3.jpg" alt="Capa do terceiro livro">
+                <h3>Livro 3</h3>
+                <p>Ana Maria Machado</p>
+                <div class="base">3°</div>
+            </article>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="recentes">
+        <h2>RECÉM ADICIONADOS</h2>
+        <p>Novas histórias rondando o nosso universo</p>
+        <canvas id="universo"></canvas>
+        
+        <div class="controles">
+            <button id="voltar">&lt;</button>
+            <button id="avancar">&gt;</button>
+        </div>
+
+        <div class="lista-livros" id="lista-recentes">
+
+            <article class="card-livro">
+                <img src="img/livro1.jpg" alt="Capa do livro">
+                <h3>O Pequeno Príncipe</h3>
+                <p>Antoine de Saint-Exupéry</p>
+            </article>
+
+            <article class="card-livro">
+                <img src="img/livro2.jpg" alt="Capa do livro">
+                <h3>Orgulho e Preconceito</h3>
+                <p>Jane Austen</p>
+            </article>
+
+            <article class="card-livro">
+                <img src="img/livro3.jpg" alt="Capa do livro">
+                <h3>Menina Bonita do Laço de Fita</h3>
+                <p>Ana Maria Machado</p>
+            </article>
+
+            <article class="card-livro">
+                <img src="img/livro1.jpg" alt="Capa do livro">
+                <h3>Livro de exemplo</h3>
+                <p>Autor do livro</p>
+            </article>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-coluna">
+                <h2>✦ Cosmos Library</h2>
+                <p>
+                    Um universo de histórias, conhecimentos
+                    e descobertas esperando por você.
+                </p>
+            </div>
+
+            <div class="footer-coluna">
+                <h3>Desenvolvedora</h3>
+                <p>Franciele Souza</p>
+                <p>Estudante de Ciência da Computação</p>
+            </div>
+
+            <div class="footer-coluna">
+                <h3>Conecte-se</h3>
+
+                <a href="https://github.com/FrancieleSZ"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/franciele-souza-developer"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+
+                <a href="https://francielesz.github.io/FrancieleSZ/"
+                   target="_blank" rel="noopener noreferrer">
+                    Portfólio
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-divisor"></div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Cosmos Library. Todos os direitos reservados.</p>
+            <p>Desenvolvido por Franciele Souza ✦</p>
+        </div>
+    </footer>
+</body>
+</html>
