@@ -24,7 +24,7 @@ HTML5, CSS3 e JavaScript
 
 ## Como ver o projeto
 
-[Teste o Projeto](link:https://francielesz.github.io/CosmosLibrary/)
+[Teste o Projeto](https://francielesz.github.io/CosmosLibrary/)
 
 ## Autora
 
